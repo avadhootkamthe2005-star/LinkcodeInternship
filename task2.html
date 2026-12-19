@@ -1,19 +1,25 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Time Table</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+ <style>
     <style>
         table {
-            border-collapse: collapse;
+            
             width: 750px;
             text-align: center;
-            margin: 30px auto;
+            margin:auto;
         }
 
         th, td {
+
             border: 2px solid black;
             padding: 12px;
+            vertical-align: middle;
+            text-align: center;
         }
 
         th {
@@ -23,81 +29,74 @@
         h2 {
             text-align: center;
         }
-    </style>
-</head>
 
+
+     
+ </style>
 <body>
+    <table border="5">
+        <tr>
+            <td>Day/Period</td>
+            <td>I<br>9:00-10:00</td>
+            <td>II<br>10:00-11:00</td>
+            <td>III<br>12:00-01:00</td>
+            <td>LUNCH<br>01:00-02:00</td>
+            <td>IV<br>02:00-03:00</td>
+            <td>V<br>03:00-04:00</td>
+            <td>VI<br>04:00-05:00</td>
+            <td>VII<br>05:00-06:00</td>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>ENG</td>
+            <td>MATHS</td>
+            <td>CHEM</td>
 
-<h2>TIME TABLE</h2>
-
-<table>
-    <tr>
-        <th>Day/Period</th>
-        <th>I<br>9:00-10:00</th>
-        <th>II<br>10:00-11:00</th>
-        <th>III<br>11:00-12:00</th>
-        <th>IV<br>12:00-1:00</th>
-        <th>V<br>1:00-2:00</th>
-        <th>VI<br>2:00-3:00</th>
-        <th>VII<br>3:00-4:00</th>
-        <th>VIII<br>4:00-5:00</th>
-    </tr>
-
-    <tr>
-        <th>Monday</th>
-        <td>Eng</td>
-        <td>Maths</td>
-        <td>Chem</td>
-        <td rowspan="6">L<br>U<br>N<br>C<br>H</td>
-        <td colspan="3">LAB</td>
-        <td>Phy</td>
-    </tr>
-
-    <tr>
-        <th>Tuesday</th>
-        <td colspan="3">LAB</td>
-        <td>Eng</td>
-        <td>Chem</td>
-        <td>Maths</td>
-        <td>SPORTS</td>
-    </tr>
-
-    <tr>
-        <th>Wednesday</th>
-        <td>Sci</td>
-        <td>Phy</td>
-        <td>Eng</td>
-        <td>Chem</td>
+            <td rowspan="6">L<br>U<br>N<br>C<br>H<br></td>
+            <td colspan="3">LAB</td>
+            
+            <td>PHY</td>
+        </tr>
+        <tr>
+             <td>Tuesday</td>
+             <td colspan="3">LAB</td>
+             <td>ENG</td>
+             <td>CHEM</td>
+             <td>MATHS</td>
+             <td>SPORTS</td>
+     </tr>
+       <tr> 
+        <td>Wednesday</td>
+        <td>SCI</td>
+        <td>PHY</td>
+        <td>ENG</td>
+        <td>CHEM</td>
         <td colspan="2">LIBRARY</td>
-        <td> </td>
-    </tr>
-
+       </tr> 
     <tr>
-        <th>Thursday</th>
-        <td>Phy</td>
-        <td>Eng</td>
-        <td>Chem</td>
-        <td>Chem</td>
+        <td>Thusday</tb>
+        <td>PHY</tb>
+        <td>ENG</tb>
+        <td>CHEM</tb>
+        <td>CHEM</tb>
         <td colspan="3">LIBRARY</td>
-    </tr>
-
-    <tr>
-        <th>Friday</th>
-        <td colspan="3">LAB</td>
-        <td colspan="3">LAB</td>
-        <td>Maths</td>
-    </tr>
-
-    <tr>
-        <th>Saturday</th>
-        <td>Eng</td>
-        <td>Chem</td>
-        <td>Maths</td>
-        <td colspan="3">SEMINAR</td>
-        <td>SPORTS</td>
-    </tr>
-
-</table>
-
+        </tr>
+        <tr> 
+            <td>Friday</td>
+            <td colspan="3">LAB</td>
+            <td>MATHS</td>
+            <td>CHEM</td>
+            <td>ENG</td>
+            <td>PHY</td>
+        </tr>
+        <tr>
+            <td>Saturday</td>
+            <td>ENG</td>
+            <td>CHEM</td>
+            <td>MATHS</td>
+            <td colspan="3">SEMINAR</td>
+            <td>SPORTS</td>
+        </tr>
+    </table>
 </body>
 </html>
